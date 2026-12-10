@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: nicolellij2scsu/nginx:eb30a4a
+    image: YOUR_DOCKERHUB_USERNAME/nginx:YOUR_SHA
     container_name: nginx-container
     ports:
       - "80:80"
@@ -8,8 +8,8 @@ services:
       - frontend
       - backend
   frontend:
-    image: nicolellij2scsu/frontend:eb30a4a
+    image: YOUR_DOCKERHUB_USERNAME/frontend:YOUR_SHA
     container_name: frontend-container
   backend:
-    image: nicolellij2scsu/backend:eb30a4a
+    image: YOUR_DOCKERHUB_USERNAME/backend:YOUR_SHA
     container_name: backend-container
